@@ -1,9 +1,3 @@
-<!--
-  This is a GitHub *profile* README. It only renders on the profile page while it lives in a
-  public repository named exactly after the account:  github.com/ischyr/ischyr  ->  README.md
-  Anywhere else it is just a file in a repo.
--->
-
 ```
  _____  _____  _____  _   _ __   __ _____ 
 |_   _|/  ___|/  __ \| | | |\ \ / /| ___ \
@@ -44,53 +38,8 @@ Out of scope is not a suggestion.
 
 ---
 
-### `operator@ischyr:~$ ./tradecraft --list`
-
-Where the certifications sit, roughly in the order an engagement moves through them.
-
-| # | Phase | Ticket |
-|:--|:--|:--|
-| `01` | Recon, OSINT, internal footholds | **PNPT** |
-| `02` | Web application, source-assisted | **OSWE** |
-| `03` | Initial access, AV/EDR evasion, lateral movement | **OSEP** |
-| `04` | Exploit development, Windows internals | **OSED** |
-| `05` | Active Directory, C2, full red team ops | **CRTO** &middot; **CRTP** |
-| `06` | End-to-end network compromise | **OSCP** &middot; **OSCE&sup3;** |
-
----
-
-### `operator@ischyr:~$ ls -l ~/operations`
-
-```console
-drwx------  research-and-development/          # where things get taken apart
-drwx------  engagement-report-generator/  js
-drwx------  red-team-ops-presentation/    js
-drwx------  rt-operations-center/         js
-drwx------  sharex-dropper/               js
-drwx------  disruption-blog/              js
-drwx------  vsix-generator/               py
-drwx------  dll-proxing/                  py
-drwx------  PwnTemplate/                  py
-```
-
-Each repo speaks for itself. Nothing here is a proof of concept looking for a target.
-
----
-
-<!--
-  Handles worth adding here once you want them public: drop them in and delete this comment.
-  Same chip style as the row at the top, so they sit with it rather than beside it.
-
   <p align="center">
-    <a href="https://linkedin.com/in/YOUR-HANDLE">
+    <a href="[https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/iulian-schifirnet-238049201/)">
       <img src="https://img.shields.io/badge/linkedin-b3001b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn">
     </a>
-    <a href="mailto:YOU@EXAMPLE.COM">
-      <img src="https://img.shields.io/badge/contact-b3001b?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0d1117" alt="Contact">
-    </a>
   </p>
--->
-
-<p align="center">
-  <sub><code>// everything above was built for engagements somebody signed for.</code></sub>
-</p>
