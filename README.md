@@ -35,11 +35,3 @@ Signed scope, or nothing runs.
 Every tool in here assumes authorisation and a client who asked for it.
 Out of scope is not a suggestion.
 ```
-
----
-
-  <p align="center">
-    <a href="https://www.linkedin.com/in/iulian-schifirnet-238049201/">
-      <img src="https://img.shields.io/badge/linkedin-b3001b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn">
-    </a>
-  </p>
