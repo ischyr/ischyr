@@ -52,7 +52,7 @@ I break into networks and applications for clients who asked for it, then write 
   <img src="assets/tools/engy-template.png" width="32.5%" alt="Engy Report: every placeholder in a Word template and whether it resolved">
 </p>
 
-**[Belchy](https://github.com/ischyr/belchy-proxy)** is an intercepting HTTP(S) proxy for web application testing: a Rust engine in a desktop app that stays responsive at 100k requests. History, Repeater, Intruder, macros and native Nuclei templates, with small JavaScript actions for the steps you repeat.
+**[Belchy](https://github.com/ischyr/belchy-suite-proxy)** is an intercepting HTTP(S) proxy for web application testing: a Rust engine in a desktop app that stays responsive at 100k requests. History, Repeater, Intruder, macros and native Nuclei templates, with small JavaScript actions for the steps you repeat.
 
 <p align="center">
   <img src="assets/tools/belchy-dashboard.png" width="32.5%" alt="Belchy: the dashboard, with traffic, findings and testing coverage">
