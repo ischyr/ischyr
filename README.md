@@ -71,5 +71,3 @@ On day 1, a small black box appeared in the rack below SW-02, with a red cable a
 On day 12, somebody dusted it. On day 40 the whole rack was recabled, carefully, around it. On day 71 a new starter asked what it did. Nobody knew, but it said not to unplug it.
 
 On day 94 it was in the report, with a photo. The first question in the debrief was whether it was safe to unplug.
-
-<sub>A work of fiction.</sub>
