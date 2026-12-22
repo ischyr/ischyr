@@ -45,3 +45,17 @@ I break into networks and applications for clients who asked for it, then write 
 ## Tools
 
 **[Engy Report](https://github.com/ischyr/engy-report)** is a pentest reporting platform that fills your own Word template. You write the findings, it writes the document: a reusable finding library, CVSS 3.1 and 4.0 scoring, and several people on one engagement. Self-hosted. There is a [tour](https://ischyr.github.io/engy-report-presentation/).
+
+<p align="center">
+  <img src="assets/tools/engy-findings.png" width="32.5%" alt="Engy Report: the findings of an engagement, ordered by CVSS score">
+  <img src="assets/tools/engy-cvss.png" width="32.5%" alt="Engy Report: the CVSS calculator inside a finding">
+  <img src="assets/tools/engy-template.png" width="32.5%" alt="Engy Report: every placeholder in a Word template and whether it resolved">
+</p>
+
+**[Belchy](https://github.com/ischyr/belchy-proxy)** is an intercepting HTTP(S) proxy for web application testing: a Rust engine in a desktop app that stays responsive at 100k requests. History, Repeater, Intruder, macros and native Nuclei templates, with small JavaScript actions for the steps you repeat.
+
+<p align="center">
+  <img src="assets/tools/belchy-dashboard.png" width="32.5%" alt="Belchy: the dashboard, with traffic, findings and testing coverage">
+  <img src="assets/tools/belchy-history.png" width="32.5%" alt="Belchy: HTTP history with a request, its response and the inspector">
+  <img src="assets/tools/belchy-repeater.png" width="32.5%" alt="Belchy: Repeater with the custom actions panel">
+</p>
