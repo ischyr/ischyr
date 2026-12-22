@@ -59,3 +59,17 @@ I break into networks and applications for clients who asked for it, then write 
   <img src="assets/tools/belchy-history.png" width="32.5%" alt="Belchy: HTTP history with a request, its response and the inspector">
   <img src="assets/tools/belchy-repeater.png" width="32.5%" alt="Belchy: Repeater with the custom actions panel">
 </p>
+
+## Day 94
+
+<p>
+  <img src="assets/red-team-dropbox-banner.jpg" width="100%" alt="A small black box in a server rack, connected by a red cable. Its label reads: do not unplug, IT dept. The caption reads: Adversary emulation, day 94. Nobody has unplugged it.">
+</p>
+
+On day 1, a small black box appeared in the rack below SW-02, with a red cable and a handwritten label.
+
+On day 12, somebody dusted it. On day 40 the whole rack was recabled, carefully, around it. On day 71 a new starter asked what it did. Nobody knew, but it said not to unplug it.
+
+On day 94 it was in the report, with a photo. The first question in the debrief was whether it was safe to unplug.
+
+<sub>A work of fiction.</sub>
