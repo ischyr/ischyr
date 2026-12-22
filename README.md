@@ -1,37 +1,47 @@
-```
- _____  _____  _____  _   _ __   __ _____ 
-|_   _|/  ___|/  __ \| | | |\ \ / /| ___ \
-  | |  \ `--. | /  \/| |_| | \ V / | |_/ /
-  | |   `--. \| |    |  _  |  \ /  |    / 
- _| |_ /\__/ /| \__/\| | | |  | |  | |\ \ 
- \___/ \____/  \____/\_| |_/  \_/  \_| \_|
-───────────────────────────────────────────────────────────────
- adversary simulation  ·  red team ops  ·  exploit development
-```
+<!--
+  This is a GitHub *profile* README. It only renders on the profile page while it lives in a
+  public repository named exactly after the account:  github.com/ischyr/ischyr  ->  README.md
 
-<p align="center">
-  <img src="https://img.shields.io/badge/role-senior%20penetration%20tester-b3001b?style=for-the-badge&labelColor=0d1117" alt="Senior Penetration Tester">
-  <img src="https://img.shields.io/badge/OSCE%C2%B3-OSEP%20%7C%20OSWE%20%7C%20OSED-8b0000?style=for-the-badge&labelColor=0d1117" alt="OSCE3: OSEP, OSWE, OSED">
-  <img src="https://img.shields.io/badge/OSCP-8b0000?style=for-the-badge&labelColor=0d1117" alt="OSCP">
-  <img src="https://img.shields.io/badge/CRTO-8b0000?style=for-the-badge&labelColor=0d1117" alt="CRTO">
-  <img src="https://img.shields.io/badge/CRTP-8b0000?style=for-the-badge&labelColor=0d1117" alt="CRTP">
-  <img src="https://img.shields.io/badge/PNPT-8b0000?style=for-the-badge&labelColor=0d1117" alt="PNPT">
+  The header is generated. To change its text, edit TEXT in assets/build-header.mjs and run it.
+-->
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.gif">
+  <img src="assets/header-dark.gif" width="100%" alt="ischyr. Senior penetration tester. Adversary simulation, red team operations and exploit development. OSCE3, OSEP, OSWE, OSED, OSCP, CRTO, CRTP, PNPT.">
+</picture>
 </p>
 
----
+<p align="center">
+  <a href="#research">Research</a> &nbsp;·&nbsp;
+  <a href="#tools">Tools</a> &nbsp;·&nbsp;
+  <a href="https://blog.disruption-academy.com">Blog</a>
+</p>
 
-### `operator@ischyr:~$ whoami`
+I break into networks and applications for clients who asked for it, then write down how. Most of what is public here is the second half: vulnerability research, notes on Windows internals, and the tools that came out of doing the work.
 
-```console
-$ id
-uid=1337(ischyr) gid=1337(operators) groups=operators,redteam,research
+> Signed scope, or nothing runs.<br>
+> Every tool in here assumes authorisation and a client who asked for it.<br>
+> Out of scope is not a suggestion.
 
-$ cat /etc/motd
-Senior Penetration Tester. Aims to the moon.
-OSCE3 = OSEP + OSWE + OSED.  Also OSCP, CRTO, CRTP, PNPT, and a few more.
+## Research
 
-$ cat ~/.rules-of-engagement
-Signed scope, or nothing runs.
-Every tool in here assumes authorisation and a client who asked for it.
-Out of scope is not a suggestion.
-```
+**Found and disclosed**
+
+| CVE | Target | Issue |
+|:--|:--|:--|
+| [`CVE-2025-57254`](https://github.com/ischyr/research-and-development/tree/main/CVE-2025-57254) | Hospital Management System 1.0 | Unauthenticated SQL injection |
+| [`CVE-2025-52203`](https://github.com/ischyr/research-and-development/tree/main/CVE-2025-52203) | DevaslanPHP project-management 1.2.4 | Stored XSS through the ticket name |
+
+**Taken apart** &nbsp;<sub>public CVEs, each with an analysis and a proof of concept</sub>
+
+| CVE | Target | Issue |
+|:--|:--|:--|
+| [`CVE-2026-85706`](https://github.com/ischyr/research-and-development/tree/main/CVE-2026-85706) | GitLab CE/EE | Unauthenticated arbitrary file read |
+| [`CVE-2026-48842`](https://github.com/ischyr/research-and-development/tree/main/CVE-2026-48842) | Roundcube Webmail | Pre-auth SQL injection in `virtuser_query` |
+| [`CVE-2026-27886`](https://github.com/ischyr/research-and-development/tree/main/CVE-2026-27886) | Strapi Content API | Sanitiser bypass, through to admin takeover |
+| [`CVE-2026-22599`](https://github.com/ischyr/research-and-development/tree/main/CVE-2026-22599) | Strapi Content-Type Builder | SQL injection through `column.defaultTo` |
+
+## Tools
+
+**[Engy Report](https://github.com/ischyr/engy-report)** is a pentest reporting platform that fills your own Word template. You write the findings, it writes the document: a reusable finding library, CVSS 3.1 and 4.0 scoring, and several people on one engagement. Self-hosted. There is a [tour](https://ischyr.github.io/engy-report-presentation/).
